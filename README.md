@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">OuterScreen · 外屏助手</h1>
 <p align="center">开盖只用外接屏，在菜单栏直接调显示器背光。</p>
-<p align="center"><a href="README.en.md">English</a> · <a href="#构建和运行">构建和运行</a> · <a href="#遇到问题">遇到问题</a> · <a href="LICENSE">MIT</a></p>
+<p align="center"><strong><a href="https://github.com/liyu230405/OuterScreen/releases/download/v1.2.0/OuterScreen-1.2.0-arm64.dmg">下载 DMG · Apple 芯片</a></strong> · <a href="README.en.md">English</a> · <a href="#构建和运行">构建和运行</a> · <a href="#遇到问题">遇到问题</a> · <a href="LICENSE">MIT</a></p>
 
 <p align="center">
   <img src="docs/panel.png" width="310" alt="浅色模式下的亮度滑块和内屏开关">
@@ -16,6 +16,12 @@ OuterScreen 是一款为 Apple 芯片 MacBook 编写的菜单栏工具。开着�
 - **切换屏幕**。手动切换，或在外屏稳定连接后自动停用内屏。自动模式默认关闭。
 - **调节背光**。通过 DDC/CI 读写显示器的硬件亮度。可以拖动滑块、在菜单栏太阳图标上滚动，或使用快捷键。
 - **恢复内屏**。手动恢复会暂停本次连接的自动切换。拔下外屏或正常退出时，应用会尝试恢复内屏。
+
+## 直接安装
+
+[下载 OuterScreen 1.2.0 安装包](https://github.com/liyu230405/OuterScreen/releases/download/v1.2.0/OuterScreen-1.2.0-arm64.dmg)，打开 DMG，将「外屏助手」拖入「应用程序」。推出磁盘映像后，从「应用程序」打开它，在菜单栏找太阳图标。适用于 Apple 芯片 MacBook，需 macOS 14 或更新系统，无需 Xcode。
+
+应用使用本地临时签名，未经 Apple 公证，首次启动可能被 macOS 拦截。请先查看 [Release 中的校验值与首次打开说明](https://github.com/liyu230405/OuterScreen/releases/tag/v1.2.0)。
 
 ## 构建和运行
 

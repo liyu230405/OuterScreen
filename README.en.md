@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/icon.png" width="104" alt="OuterScreen"></p>
 <h1 align="center">OuterScreen</h1>
 <p align="center">Use an external monitor with your MacBook open and adjust its backlight from the menu bar.</p>
-<p align="center"><a href="README.md">简体中文</a> · <a href="#build">Build</a> · <a href="#recovery">Recovery</a> · <a href="LICENSE">MIT</a></p>
+<p align="center"><strong><a href="https://github.com/liyu230405/OuterScreen/releases/download/v1.2.0/OuterScreen-1.2.0-arm64.dmg">Download DMG · Apple silicon</a></strong> · <a href="README.md">简体中文</a> · <a href="#build">Build</a> · <a href="#recovery">Recovery</a> · <a href="LICENSE">MIT</a></p>
 
 <p align="center">
   <img src="docs/panel.png" width="310" alt="Light mode preview with example values">
@@ -9,6 +9,12 @@
 </p>
 
 OuterScreen removes the built-in display from the active desktop while the lid stays open. Keep using the keyboard, trackpad and Touch ID without losing the pointer or windows on a dark panel. You can also adjust a wired monitor's hardware brightness over DDC/CI.
+
+## Install
+
+[Download OuterScreen 1.2.0](https://github.com/liyu230405/OuterScreen/releases/download/v1.2.0/OuterScreen-1.2.0-arm64.dmg) for Apple silicon MacBooks running macOS 14 or later. Drag 外屏助手 to Applications, eject the disk image, then launch it from Applications. Look for the sun in the menu bar. No Xcode required.
+
+The app is ad hoc signed and has no Apple notarization. macOS may block the first launch. Check the [release checksum and first-launch instructions](https://github.com/liyu230405/OuterScreen/releases/tag/v1.2.0) before opening it.
 
 ## Build
 
